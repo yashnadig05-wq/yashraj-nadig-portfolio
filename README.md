@@ -40,7 +40,7 @@ everything else (navigation, scroll choreography, camera stops) adapts automatic
 - Each project has a `status` (`Ongoing development`, `Academic project`, `Early research & setup`, `Concept`, `Completed`, `Experiment`, `Ambition`). Keep these honest — they drive the coloured status chips.
 - Add more projects to `otherWork` to fill the *Other work* chapter.
 - Each skill has `validated` and `evidence`. When you set `validated: true`, the card shows *Validated — evidence* instead of *In development*.
-- Contact details: set `contact.email` and the LinkedIn / GitHub `href`s.
+- Contact details: `contact.email` and `contact.phone` are set. Add the LinkedIn / GitHub `href`s.
 
 Images live in `public/media/`. Replace a file with the same name, or point `site.ts` at a new one.
 

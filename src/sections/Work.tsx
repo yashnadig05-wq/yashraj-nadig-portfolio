@@ -89,33 +89,22 @@ function ProjectSection({ p, flip, first }: { p: Project; flip: boolean; first: 
 
           <div className="project__visual">
             {p.id === 'aeriva' ? (
-              <div className="render-stack">
-                <figure data-reveal="clip">
-                  <div className="emblem-card emblem-card--dark" style={{ aspectRatio: '16 / 10' }}>
-                    <img src={p.emblem} alt="Aeriva emblem — a leaf-green ribbon A wrapped around a DNA helix" loading="lazy" />
-                  </div>
+              <div className="aeriva-visual">
+                <figure className="float-mark float-mark--product" data-reveal>
+                  <img src={p.images[0].src} alt={p.images[0].alt} loading="lazy" />
+                  <figcaption>{p.images[0].caption}</figcaption>
                 </figure>
-                {p.images.map((img) => (
-                  <figure key={img.src} data-reveal="clip" data-start="top 75%">
-                    <img src={img.src} alt={img.alt} loading="lazy" />
-                    {img.caption && <figcaption>{img.caption}</figcaption>}
-                  </figure>
-                ))}
+                <img className="float-mark float-mark--badge" src={p.emblem} alt="Aeriva emblem — a leaf-green ribbon A wrapped around a DNA helix" loading="lazy" data-reveal />
               </div>
-            ) : p.id === 'yathi-exports' ? (
-              <>
-                <p className="project__visual-label">Brand mark — in development</p>
-                <div className="emblem-card" data-reveal="clip">
-                  <img src={p.emblem} alt="Yathi emblem — a sapling growing from a Y with roots over furrowed fields" loading="lazy" />
-                </div>
-              </>
             ) : (
-              <>
-              <p className="project__visual-label">Brand identity</p>
-              <div className="emblem-card" data-reveal="clip">
-                <img src={p.images[0]?.src ?? p.emblem} alt={p.images[0]?.alt ?? `${p.title} emblem`} loading="lazy" />
-              </div>
-              </>
+              <figure className="float-mark" data-reveal>
+                <img
+                  src={p.id === 'yathi-exports' ? p.emblem : p.images[0]?.src ?? p.emblem}
+                  alt={p.id === 'yathi-exports' ? 'Yathi emblem — a sapling growing from a Y with roots over furrowed fields' : p.images[0]?.alt ?? `${p.title} emblem`}
+                  loading="lazy"
+                />
+                <figcaption>{p.id === 'yathi-exports' ? 'Brand mark — in development' : 'Brand identity'}</figcaption>
+              </figure>
             )}
           </div>
         </div>
@@ -210,6 +199,7 @@ export function Future() {
   return (
     <section id="future" className="chapter future" data-anchor="future" aria-labelledby="future-title">
       <div className="future__sticky">
+        <img className="future__figure" src={media.figureFull} alt="" aria-hidden="true" loading="lazy" />
         <p className="kicker">{future.kicker}</p>
         <h2 id="future-title" className="future__statement" data-reveal="track">
           {future.statement.map((l) => (
@@ -281,6 +271,12 @@ export function Contact() {
                 </span>
                 {hasEmail ? <a href={`mailto:${contact.email}`}>{contact.email}</a> : <Value value={contact.email} label="Email" />}
               </li>
+              <li>
+                <span className="label" style={{ margin: 0 }}>
+                  Phone
+                </span>
+                <a href={contact.phone.href}>{contact.phone.display}</a>
+              </li>
               {contact.links.map((l) => (
                 <li key={l.label}>
                   <span className="label" style={{ margin: 0 }}>
@@ -296,8 +292,8 @@ export function Contact() {
                 </li>
               ))}
             </ul>
-            <figure className="contact-portrait" data-reveal="clip">
-              <img src={media.gardenSuit} alt="Yashraj Nadig standing in a black suit on a garden path at golden hour" loading="lazy" />
+            <figure className="contact-portrait" data-reveal>
+              <img src={media.portraitFormal} alt="Portrait of Yashraj Nadig smiling, in a black blazer and maroon shirt" loading="lazy" />
             </figure>
           </div>
 

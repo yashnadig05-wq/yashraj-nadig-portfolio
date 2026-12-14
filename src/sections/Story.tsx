@@ -46,9 +46,9 @@ export function Identity() {
   return (
     <section id="identity" className="chapter" data-anchor="identity" aria-labelledby="identity-title">
       <div className="panel panel--wide identity-grid">
-        <figure className="portrait" data-reveal="clip">
-          <span className="portrait__frame" aria-hidden="true" />
-          <img src={media.portraitStudio} alt="Portrait of Yashraj Nadig in a black suit against a grey wall" loading="lazy" width={1000} height={1335} />
+        <figure className="portrait" data-reveal>
+          <span className="portrait__halo" aria-hidden="true" />
+          <img src={media.portraitStudio} alt="Portrait of Yashraj Nadig in a black suit and open-collared black shirt" loading="lazy" width={900} height={1200} />
           <figcaption>Yashraj N. Nadig</figcaption>
         </figure>
         <div className="panel--scrim">

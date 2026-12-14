@@ -6,13 +6,14 @@ Everything below is shown on the site as a clearly-marked placeholder or a draft
 
 | Item | Where it appears | Edit in |
 | --- | --- | --- |
-| Email address | Contact chapter; also enables the email fallback for the form | `contact.email` |
 | LinkedIn URL | Contact chapter | `contact.links` |
 | GitHub URL (or remove the row) | Contact chapter | `contact.links` |
 | Your role and contribution, for each of the three projects | Each project's *My role* row | `projects[].role` |
 | Website or demo for Yathi Global Exports, if one exists | Project 03 | `projects[2].link` |
 
 ## Please confirm
+
+- **Phone country code.** Your number is shown as **+91 63620 79963** and dials `+916362079963`. Edit `contact.phone` if it should be different.
 
 - **Aeriva vs. Arevia.** The supplied logo image spells **AREVIA**; the brief and the product renders say **AERIVA**. The site uses *Aeriva* and shows only the logo emblem, not its wordmark.
 - **Yathi Global Exports vs. Yathi Global Industries.** The supplied logo reads *Yathi Global Industries — Rooted in nature. Built for tomorrow.* The site uses *Yathi Global Exports* and shows only the emblem.
@@ -31,5 +32,13 @@ Everything below is shown on the site as a clearly-marked placeholder or a draft
 ## Supplied but not used
 
 - **Red-toned portrait with a "Meta AI" watermark.** It's an AI-stylised image, so it isn't presented as a photograph.
-- **Formal headshot on a white background.** Its white background clashes with the dark world, so the garden portrait is used in Contact instead. It's a good candidate for LinkedIn or a press kit.
 - **The early-years photo** was removed at your request and is not in the repository.
+
+## Background removal
+
+Backgrounds were removed so the people and marks sit directly in the dark world:
+
+- **Portraits.** The studio portrait (Identity), the formal headshot (Contact), the full-length garden photo (Future) and the motorcycle (Interests) are cut-outs. The originals are untouched photographs; only the backgrounds were removed.
+- **Logos.** The Yathi Vana, Yathi and Aeriva marks were keyed off their paper or dark backgrounds. For the dark site the dark-green parts are shown in ivory, while the gold parts stay gold. Please replace these with your vector or transparent PNG master files if you have them.
+- **Aeriva product render.** This is cut out from the supplied concept sheet. It is still captioned as a concept render.
+- **Landscape photos** (field, hills) keep their backgrounds on purpose. The scenery is the point of those photos.

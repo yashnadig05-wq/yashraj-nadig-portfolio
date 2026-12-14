@@ -136,7 +136,7 @@ export function Interests() {
       </ul>
       <div className="travel-strip">
         <img src={media.hillsTravel} alt="Yashraj smiling on a hilltop above forested valleys" loading="lazy" />
-        <img src={media.motorcycle} alt="A matte black motorcycle parked on asphalt" loading="lazy" />
+        <img src={media.motorcycle} alt="A matte black classic motorcycle" loading="lazy" />
       </div>
       <div className="screen panel--scrim">
         <p className="label">{interests.screenLabel}</p>

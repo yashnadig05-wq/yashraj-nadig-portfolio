@@ -35,14 +35,14 @@ export const person = {
 }
 
 export const media = {
-  portraitStudio: '/media/portrait-studio.webp',
-  portraitFormal: '/media/portrait-formal.webp',
-  gardenSuit: '/media/garden-suit.webp',
+  portraitStudio: '/media/cutout-studio.webp', // background removed
+  portraitFormal: '/media/cutout-formal.webp', // background removed
+  figureFull: '/media/cutout-garden.webp', // background removed
   fieldHorizon: '/media/field-horizon.webp',
   fieldGaze: '/media/field-gaze.webp',
   fieldWalk: '/media/field-walk.webp',
   hillsTravel: '/media/hills-travel.webp',
-  motorcycle: '/media/motorcycle.webp',
+  motorcycle: '/media/cutout-motorcycle.webp', // background removed
   signature: '/media/signature.png',
 }
 
@@ -185,8 +185,8 @@ export const projects: Project[] = [
       'To explore how a resort can feel genuinely beyond the ordinary: rooted in its landscape, calm in its design and premium in its experience.', // DRAFT
     role: PLACEHOLDER,
     link: 'https://radiant-choux-df070a.netlify.app/',
-    emblem: '/media/yathi-vana-emblem.webp',
-    images: [{ src: '/media/yathi-vana-logo.webp', alt: 'Yathi Vana brand mark — Beyond the Ordinary' }],
+    emblem: '/media/yathi-vana-emblem-light.webp',
+    images: [{ src: '/media/yathi-vana-logo-light.webp', alt: 'Yathi Vana brand mark — Beyond the Ordinary' }],
     disclaimer: 'Ongoing development initiative. Facilities shown or described are planned, not operational.',
   },
   {
@@ -201,10 +201,9 @@ export const projects: Project[] = [
     purpose: 'To investigate how living biological systems might become the basis of a useful product.', // DRAFT
     role: PLACEHOLDER,
     link: 'https://dainty-vacherin-5e4da2.netlify.app/',
-    emblem: '/media/aeriva-emblem.webp',
+    emblem: '/media/aeriva-emblem-clear.webp',
     images: [
-      { src: '/media/aeriva-concept-front.webp', alt: 'Concept render of the Aeriva bioreactor, front view', caption: 'Concept render — not a manufactured product' },
-      { src: '/media/aeriva-concept-detail.webp', alt: 'Concept render detail of the luminous algae column', caption: 'Concept render — detail' },
+      { src: '/media/aeriva-product.webp', alt: 'Concept render of the Aeriva bioreactor: ivory body, gold crown with a solar top, and a glowing algae column', caption: 'Concept render — not a manufactured product' },
     ],
     layers: [
       { label: 'Scientific exploration', status: 'Academic project', body: 'Algae and biotechnology concepts explored as part of an academic project.' },
@@ -225,7 +224,7 @@ export const projects: Project[] = [
     purpose: 'To bring carefully sourced Indian botanicals to an international market.', // DRAFT
     role: PLACEHOLDER,
     link: undefined,
-    emblem: '/media/yathi-emblem.webp',
+    emblem: '/media/yathi-emblem-light.webp',
     images: [],
     details: {
       label: 'Product interests',
@@ -270,7 +269,8 @@ export const contact = {
   kicker: 'Chapter 09 — Contact',
   headline: ['Let’s build', 'something.'],
   // Replace PLACEHOLDER with real values. Empty / placeholder links are shown as "to be added".
-  email: PLACEHOLDER,
+  email: 'yashnadig05@gmail.com',
+  phone: { display: '+91 63620 79963', href: 'tel:+916362079963' },
   links: [
     { label: 'LinkedIn', href: PLACEHOLDER },
     { label: 'GitHub', href: PLACEHOLDER },
