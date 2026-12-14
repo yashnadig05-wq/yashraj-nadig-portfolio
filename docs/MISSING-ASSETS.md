@@ -15,7 +15,6 @@ Everything below is shown on the site as a clearly-marked placeholder or a draft
 
 - **Phone country code.** Your number is shown as **+91 63620 79963** and dials `+916362079963`. Edit `contact.phone` if it should be different.
 - **Draft copy** (marked `// DRAFT` in `src/content/site.ts`): your personal philosophy, the Origins pull-quote, and each project's *Purpose* line. Rewrite them in your own words.
-- **Motorcycle photo.** It's shown under *Machines* as an interest image. It is not captioned as yours. Tell me if it is.
 - **Photo captions.** The field photographs are not captioned with a location. Tell me if they were taken in Chitradurga and you'd like that said.
 
 ## Would strengthen the site

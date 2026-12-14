@@ -339,7 +339,9 @@ main { position: relative; z-index: 2; overflow-x: clip; }
 .interest__items { color: var(--ivory-dim); font-size: 0.95rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
 .interest__items span + span::before { content: '/'; margin-right: 1rem; color: var(--bronze); }
 .interest:hover .interest__title { color: var(--gold); transform: translateX(0.5rem); }
-.interest__img { position: absolute; right: 6%; top: 50%; width: clamp(180px, 22vw, 340px); max-height: 240px; object-fit: contain; filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.7)); transform: translateY(-50%) scale(0.92) rotate(-2deg); opacity: 0; pointer-events: none; transition: opacity 0.6s var(--ease), transform 0.8s var(--ease); z-index: 2; }
+.interest__img { margin: 0; position: absolute; left: 37%; top: 50%; width: clamp(160px, 17vw, 250px); display: grid; justify-items: center; gap: 0.6rem; transform: translateY(-50%) scale(0.92) rotate(-2deg); opacity: 0; pointer-events: none; transition: opacity 0.6s var(--ease), transform 0.8s var(--ease); z-index: 2; }
+.interest__img img { width: 100%; max-height: 240px; object-fit: contain; filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.7)); }
+.interest__img figcaption, .travel-strip figcaption { font-size: 0.58rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--muted); text-align: center; }
 .interest:hover .interest__img, .interest:focus-within .interest__img { opacity: 1; transform: translateY(-50%) scale(1) rotate(0); }
 .screen { margin-top: 8vh; display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: 2rem; align-items: baseline; }
 .screen ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 2.4rem; }
@@ -466,7 +468,8 @@ main { position: relative; z-index: 2; overflow-x: clip; }
   .interest__img { display: none; }
   .travel-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 2.4rem; }
   .travel-strip img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
-  .travel-strip img[src*='cutout'] { object-fit: contain; }
+  .travel-strip figure { margin: 0; display: grid; align-content: center; gap: 0.6rem; }
+  .travel-strip figure img { aspect-ratio: auto; object-fit: contain; }
   .future__figure { right: -6%; height: 42vh; opacity: 0.45; }
   .float-mark--badge { right: 0; width: 28%; }
   .milestone { min-height: 70vh; }

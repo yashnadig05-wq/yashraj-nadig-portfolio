@@ -130,13 +130,21 @@ export function Interests() {
                 <span key={it}>{it}</span>
               ))}
             </p>
-            {g.image && <img className="interest__img" src={g.image} alt="" loading="lazy" aria-hidden="true" />}
+            {g.image && (
+              <figure className="interest__img" aria-hidden="true">
+                <img src={g.image} alt="" loading="lazy" />
+                {g.caption && <figcaption>{g.caption}</figcaption>}
+              </figure>
+            )}
           </li>
         ))}
       </ul>
       <div className="travel-strip">
         <img src={media.hillsTravel} alt="Yashraj smiling on a hilltop above forested valleys" loading="lazy" />
-        <img src={media.motorcycle} alt="A matte black classic motorcycle" loading="lazy" />
+        <figure>
+          <img src={media.motorcycle} alt="Yashraj's matte black classic motorcycle" loading="lazy" />
+          <figcaption>My motorcycle</figcaption>
+        </figure>
       </div>
       <div className="screen panel--scrim">
         <p className="label">{interests.screenLabel}</p>

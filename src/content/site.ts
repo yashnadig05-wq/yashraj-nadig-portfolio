@@ -140,10 +140,10 @@ export const interests = {
   headline: ['What pulls', 'my attention.'],
   note: 'Interests and inspirations — the things I study, follow and admire. Not claims of professional experience.',
   groups: [
-    { title: 'Technology', items: ['Artificial intelligence', 'Emerging innovations'], image: undefined as string | undefined },
-    { title: 'Machines', items: ['Automobiles', 'BMW & supercars', 'Formula 1 & motorsport'], image: media.motorcycle },
+    { title: 'Technology', items: ['Artificial intelligence', 'Emerging innovations'], image: undefined as string | undefined, caption: undefined as string | undefined },
+    { title: 'Machines', items: ['Automobiles', 'BMW & supercars', 'Formula 1 & motorsport'], image: media.motorcycle, caption: 'My motorcycle' },
     { title: 'Markets', items: ['Business', 'Finance & investing'], image: undefined },
-    { title: 'Movement', items: ['Travelling', 'Exploring new places'], image: media.hillsTravel },
+    { title: 'Movement', items: ['Travelling', 'Exploring new places'], image: media.hillsTravel, caption: undefined },
     { title: 'Image', items: ['Photography', 'Cinematography'], image: undefined },
     { title: 'Form', items: ['Design', 'Architecture & aesthetics'], image: undefined },
   ],
