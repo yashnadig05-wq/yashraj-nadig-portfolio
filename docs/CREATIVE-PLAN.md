@@ -12,7 +12,7 @@
 | Yathi Global Exports | Supplied logo reads **"Yathi Global Industries — Rooted in nature. Built for tomorrow."** Emblem: Y-shaped sapling with roots over furrowed fields, forest green + gold. |
 | Photographs | Studio portrait, formal headshot, garden portrait (cropped from a phone screenshot), three field/landscape images, a hill-top travel image, a motorcycle image and a signature. |
 
-**Naming:** the name **Aeriva** is confirmed. The supplied logo file's wordmark is misspelled *AREVIA*, so only its emblem is used. **Still to confirm** (see `MISSING-ASSETS.md`): the exports logo says **Yathi Global Industries** while the brief says **Yathi Global Exports**. The site uses the brief's name and shows only the logo *emblem*.
+**Naming:** the name **Aeriva** is confirmed. The supplied logo file's wordmark is misspelled *AREVIA*, so only its emblem is used. The name **Yathi Global Exports** is confirmed. The supplied logo reads *Yathi Global Industries*, so only its emblem is used.
 
 ## 2. Creative direction
 
